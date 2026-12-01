@@ -1,0 +1,96 @@
+{
+  "project": "https://github.com/devicons/devicon",
+  "revision": "32fe1d3b3f36ad11f90ab94f7db59738139c2bf6",
+  "logos": [
+    {
+      "label": "Python",
+      "name": "python",
+      "source": "https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/python/python-original.svg"
+    },
+    {
+      "label": "Pandas",
+      "name": "pandas",
+      "source": "https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/pandas/pandas-original.svg"
+    },
+    {
+      "label": "NumPy",
+      "name": "numpy",
+      "source": "https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/numpy/numpy-original.svg"
+    },
+    {
+      "label": "MySQL",
+      "name": "mysql",
+      "source": "https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/mysql/mysql-original.svg"
+    },
+    {
+      "label": "Scikit-learn",
+      "name": "scikitlearn",
+      "source": "https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/scikitlearn/scikitlearn-original.svg"
+    },
+    {
+      "label": "TensorFlow",
+      "name": "tensorflow",
+      "source": "https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/tensorflow/tensorflow-original.svg"
+    },
+    {
+      "label": "Keras",
+      "name": "keras",
+      "source": "https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/keras/keras-original.svg"
+    },
+    {
+      "label": "OpenCV",
+      "name": "opencv",
+      "source": "https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/opencv/opencv-original.svg"
+    },
+    {
+      "label": "Jupyter",
+      "name": "jupyter",
+      "source": "https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/jupyter/jupyter-original.svg"
+    },
+    {
+      "label": "React",
+      "name": "react",
+      "source": "https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/react/react-original.svg"
+    },
+    {
+      "label": "Node.js",
+      "name": "nodejs",
+      "source": "https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/nodejs/nodejs-original.svg"
+    },
+    {
+      "label": "MongoDB",
+      "name": "mongodb",
+      "source": "https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/mongodb/mongodb-original.svg"
+    },
+    {
+      "label": "Flutter",
+      "name": "flutter",
+      "source": "https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/flutter/flutter-original.svg"
+    },
+    {
+      "label": "Dart",
+      "name": "dart",
+      "source": "https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/dart/dart-original.svg"
+    },
+    {
+      "label": "Firebase",
+      "name": "firebase",
+      "source": "https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/firebase/firebase-original.svg"
+    },
+    {
+      "label": "Git",
+      "name": "git",
+      "source": "https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/git/git-original.svg"
+    },
+    {
+      "label": "GitHub",
+      "name": "github",
+      "source": "https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/github/github-original.svg"
+    },
+    {
+      "label": "VS Code",
+      "name": "vscode",
+      "source": "https://raw.githubusercontent.com/devicons/devicon/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/vscode/vscode-original.svg"
+    }
+  ]
+}
