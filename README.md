@@ -2,11 +2,11 @@
 
 A personal portfolio showcasing my skills, experience, and projects in machine learning, data analytics, mobile development, and full-stack web development.
 
-Built with HTML, CSS, and vanilla JavaScript, with a green aesthetic and responsive layouts for desktop, tablet, and mobile.
+Built with HTML, CSS, and vanilla JavaScript, with a orange, peach, and cream design and responsive layouts for desktop, tablet, and mobile.
 
 ## Features
 
-- Sage and forest-green theme with responsive navigation.
+- Orange, peach, and cream theme with responsive navigation.
 - Filterable project cards with detailed project popups.
 - Transparent, horizontally scrolling tool logos.
 - Resume preview that closes with an outside tap, Escape, or the close button.
@@ -23,7 +23,7 @@ Built with HTML, CSS, and vanilla JavaScript, with a green aesthetic and respons
 | Roads To Go | Mobile application developed during a Flutter internship. | Flutter, Dart, Firebase |
 | E-Commerce Web Application | Full-stack e-commerce project. | MongoDB, Express.js, React, Node.js |
 
-Project preview graphics are illustrative UI concepts.
+Project cards feature screenshots of StockWise, the e-commerce website, and Roads To Go.
 
 ## Run locally
 

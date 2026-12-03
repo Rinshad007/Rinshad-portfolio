@@ -1,4 +1,4 @@
-:root { color-scheme: light; --accent: #237653; --ink: #1c3328; --muted: #536a5b; --line: #dce6db; }
+:root { color-scheme: light; --accent: #ad3b08; --ink: #28221f; --muted: #536a5b; --line: #e5d7ca; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 6rem; }
 body { margin: 0; background: #edf4e9; color: var(--ink); font: 1rem/1.75 "Segoe UI", Arial, sans-serif; overflow-wrap: break-word; }
@@ -6,7 +6,7 @@ h1, h2, h3, p, ul, dl, dd { margin: 0; }
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; text-underline-offset: 4px; }
 a:focus-visible { outline: 3px solid #537b35; outline-offset: 4px; }
-::selection { background: #d5e9be; color: #173d30; }
+::selection { background: #d5e9be; color: #29231f; }
 .skip-link { position: fixed; top: -100px; left: 1rem; padding: .75rem 1rem; background: #fff; z-index: 10; }
 .skip-link:focus { top: 1rem; }
 .page-header { position: sticky; top: 0; z-index: 2; background: #fbfdf9f5; backdrop-filter: blur(16px); border-bottom: 1px solid var(--line); }
